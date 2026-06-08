@@ -1,0 +1,5 @@
+imgW=480 imgH=640
+faceBox left=88 top=170 right=369 bottom=451
+LEFT_EYE=(188.3533,279.72626)
+RIGHT_EYE=(276.49023,284.47192)
+eyeCropSize=57

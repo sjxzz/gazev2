@@ -1,0 +1,10 @@
+{
+  "version": "v1.0",
+  "calibrated_at": "2026-06-03T15:30:00+08:00",
+  "method": "krr",
+  "validation": {
+    "loo_max_pct": 6.2,
+    "loo_max_cm": 0.82,
+    "validation_status": "OK"
+  }
+}

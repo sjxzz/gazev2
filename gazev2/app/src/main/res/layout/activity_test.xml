@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#000000">
+
+    <com.example.gazev2.usage.GazeOverlayView
+        android:id="@+id/gazeOverlay"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="12dp"
+        android:layout_gravity="top"
+        android:background="#80000000">
+
+        <TextView android:id="@+id/tvStats"
+            android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:textColor="#FFFFFF"
+            android:textSize="14sp" android:text="FPS:-- 延迟:--ms 检测:--" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:padding="12dp"
+        android:layout_gravity="bottom">
+
+        <Button android:id="@+id/btnRecord" android:layout_width="0dp"
+            android:layout_height="48dp" android:layout_weight="1"
+            android:text="开始录制" android:layout_marginEnd="8dp" android:enabled="false" />
+        <Button android:id="@+id/btnCapture9" android:layout_width="0dp"
+            android:layout_height="48dp" android:layout_weight="1"
+            android:text="捕捉 9 点" android:layout_marginEnd="8dp" android:enabled="false" />
+        <Button android:id="@+id/btnFinish" android:layout_width="0dp"
+            android:layout_height="48dp" android:layout_weight="1"
+            android:text="完成" />
+    </LinearLayout>
+
+</FrameLayout>
